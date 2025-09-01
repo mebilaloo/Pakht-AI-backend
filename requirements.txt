@@ -1,0 +1,52 @@
+# Core LangGraph and LangChain dependencies
+langgraph==0.2.16
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-openai==0.1.25
+langchain-anthropic==0.1.23
+
+# Vector database and embeddings
+chromadb==0.4.24
+openai==1.58.1
+
+# PDF processing
+pypdf2==3.0.1
+pymupdf==1.24.1
+pdfplumber==0.11.4
+
+# FastAPI and web framework
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.20
+
+# Database and ORM
+sqlalchemy==2.0.34
+alembic==1.14.1
+psycopg2-binary==2.9.9
+
+# Environment and configuration
+python-dotenv==1.0.1
+pydantic==2.10.4
+pydantic-settings==2.6.1
+
+# Utilities
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dateutil==2.9.0
+pandas==2.2.3
+numpy==1.26.4
+
+# Monitoring and logging
+structlog==24.4.0
+prometheus-client==0.21.1
+
+# Testing
+pytest==8.2.2
+pytest-asyncio==0.24.0
+httpx==0.28.1
+
+# Development
+black==24.3.0
+isort==5.13.2
+flake8==7.1.1
+mypy==1.12.0
